@@ -72,55 +72,27 @@ Actividades de aprendizaje				10%<br>
 
 
 
+BIBLIOGRAFÍA BÁSICA<br>
+
+Soluciones Móviles<br>
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-BIBLIOGRAFÍA BÁSICA
-
-Soluciones Móviles
- 
- 
- 
- 
-TIPO
-TÍTULO
-AUTOR
-EDITORIAL
-AÑO
 1
 Libro
 Data computer comunications
 Stallings, William
 Pearson
-2000
+2000<br>
 2
 Libro
 RDSI, conceptos funcionalidad y servicios
 Kessler, Gary;  Southwick, Peter
 McGraw Hill
-2001
+2001<br>
 3
 Libro
 Redes e Internet de alta velocidad: rendimiento y calidad de servicio
 Stallings  William
 Pearson
-2004
+2004<br>
 
